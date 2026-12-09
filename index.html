@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#112031">
+  <link rel="icon" href="https://sivivatu.github.io/padel-pulse-beta/icon.png">
+  <title>Padel Pulse · Beta</title>
+  <style>
+    :root{--ink:#112031;--lime:#cce840;--muted:#5d6b7a;--line:#dde3ea;--bg:#f5f7fa}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.6 system-ui,sans-serif}.wrap{max-width:760px;margin:auto;padding:24px}header{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:18px}header img{width:44px;height:44px;border-radius:10px}header strong{font-size:22px}header span{margin-left:auto;font-size:12px;color:var(--muted)}h1{font-size:34px;line-height:1.2;margin:32px 0 8px}p{color:var(--muted)}.card{background:var(--ink);color:#e8eef5;border-radius:14px;padding:22px;margin:24px 0}.card p{color:#b6c3d1}.button{display:block;text-align:center;background:var(--lime);color:var(--ink);font-weight:700;text-decoration:none;padding:14px;border-radius:8px;margin-top:14px}.button.alt{background:transparent;color:var(--lime);border:1px solid var(--lime)}a{color:var(--ink)}code{display:block;word-break:break-all;background:#e9edf2;padding:10px;border-radius:6px;font-size:12px}ol li{margin-bottom:8px}details{margin-top:24px;color:var(--muted);font-size:13px}.qr{width:140px;height:140px;border:8px solid #fff;border-radius:8px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><img src="https://sivivatu.github.io/padel-pulse-beta/icon.png" alt=""><strong>Padel Pulse</strong><span>BETA · 0.1.0-beta.1</span></header>
+    <h1>Score padel from your phone and your wrist.</h1>
+    <p>Point-by-point padel scoring with games, sets and tie-breaks, plus an optional Wear OS companion.</p>
+
+    <div class="card">
+      <strong>Phone app (F-Droid)</strong>
+      <p>The recommended way is the shared <em>Sivivatu Apps</em> repository, which also carries Battery Monitor and Wilderguard. Add it once and updates arrive in F-Droid.</p>
+      <a class="button" href="https://sivivatu.github.io/fdroid/">Add Sivivatu Apps to F-Droid ↗</a>
+      <a class="button alt" href="https://sivivatu.github.io/padel-pulse-beta/fdroid/repo/io.github.sivivatu.padelpulse_1.apk">Or download the signed phone APK · 27.5 MB</a>
+    </div>
+
+    <div class="card">
+      <strong>Wear OS companion (sideload)</strong>
+      <p>F-Droid has no Wear OS client, so install the watch app directly. It needs the phone app installed and Google Play services on the phone.</p>
+      <a class="button" href="https://sivivatu.github.io/padel-pulse-beta/wear/padel-pulse-wear_1.apk">Download the signed watch APK · 19.4 MB</a>
+      <ol>
+        <li>On the watch: Settings → System → About → tap <em>Build number</em> 7 times.</li>
+        <li>Settings → Developer options → enable <em>ADB debugging</em> and <em>Wireless debugging</em>, then <em>Pair new device</em>.</li>
+        <li>From a computer: <code>adb pair &lt;ip:pair-port&gt;</code><code>adb connect &lt;ip:port&gt;</code><code>adb install padel-pulse-wear.apk</code></li>
+        <li>No computer? A phone app such as Wear Installer 2 or Bugjaeger can push the downloaded APK over the same wireless debugging connection.</li>
+      </ol>
+    </div>
+
+    <p>Prefer this app's own feed? Add it directly:</p>
+    <code>https://sivivatu.github.io/padel-pulse-beta/fdroid/repo?fingerprint=714634D39A45ABC0A54BDC0351A57B932497359E64EFEE2874AF62E5AE2DCAE1</code>
+    <p><img class="qr" src="https://sivivatu.github.io/padel-pulse-beta/fdroid/repo/index.png" alt="QR code for the Padel Pulse beta repository"></p>
+
+    <details><summary>Verify the signed beta</summary>
+      <p>Repository certificate SHA-256<code>714634D39A45ABC0A54BDC0351A57B932497359E64EFEE2874AF62E5AE2DCAE1</code></p>
+      <p>App signing certificate SHA-256 (phone and watch)<code>B116B78BBEF59385FE0C76261A2F2F0D13E366EA947ECAA7CA26C4A25D44D66C</code></p>
+      <p>Phone APK SHA-256<code>edf62c68d2c875e576b73a76aa1346059877943c7e112dc8d3cfc9122ffcd774</code></p>
+      <p>Watch APK SHA-256<code>2f73146852b137385057daa2be9703614f9ffb9f5fd4cfebb329baf3610cca3f</code></p>
+      <p>Package: io.github.sivivatu.padelpulse · 0.1.0-beta.1. This is an unlisted, developer-run repository; anyone with the link can download it.</p>
+    </details>
+  </div>
+</body>
+</html>
