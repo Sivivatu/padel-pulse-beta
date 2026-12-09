@@ -29,11 +29,12 @@
       <p>F-Droid has no Wear OS client, so install the watch app directly. It needs the phone app installed and Google Play services on the phone.</p>
       <a class="button" href="https://sivivatu.github.io/padel-pulse-beta/wear/padel-pulse-wear_1.apk">Download the signed watch APK · 19.4 MB</a>
       <ol>
-        <li>On the watch: Settings → System → About → tap <em>Build number</em> 7 times.</li>
-        <li>Settings → Developer options → enable <em>ADB debugging</em> and <em>Wireless debugging</em>, then <em>Pair new device</em>.</li>
-        <li>From a computer: <code>adb pair &lt;ip:pair-port&gt;</code><code>adb connect &lt;ip:port&gt;</code><code>adb install padel-pulse-wear.apk</code></li>
-        <li>No computer? A phone app such as Wear Installer 2 or Bugjaeger can push the downloaded APK over the same wireless debugging connection.</li>
+        <li>Download the watch APK above onto your <strong>phone</strong> (don't open it there).</li>
+        <li>Install <a style="color:var(--lime)" href="https://freepoc.org/wear-installer-2-help-page/">Wear Installer 2</a> on your phone.</li>
+        <li>On the watch, turn on Developer options, <em>ADB debugging</em> and <em>Wireless debugging</em>, then pair with Wear Installer 2 using the watch's pairing code.</li>
+        <li>In Wear Installer 2, pick the downloaded APK and tap <em>Install</em>.</li>
       </ol>
+      <a class="button alt" href="https://github.com/Sivivatu/padel-pulse-beta#2-install-the-watch-app-from-your-phone">Full step-by-step watch setup guide ↗</a>
     </div>
 
     <p>Prefer this app's own feed? Add it directly:</p>
