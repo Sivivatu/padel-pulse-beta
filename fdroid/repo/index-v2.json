@@ -14,7 +14,7 @@
       }
     },
     "address": "https://sivivatu.github.io/padel-pulse-beta/fdroid/repo",
-    "timestamp": 1796853172000,
+    "timestamp": 1796853434000,
     "categories": {
       "Sports & Health": {
         "name": {
@@ -89,10 +89,7 @@
                 "name": "io.github.sivivatu.padelpulse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         },
         "edf62c68d2c875e576b73a76aa1346059877943c7e112dc8d3cfc9122ffcd774": {
           "added": 1796817440000,
