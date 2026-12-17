@@ -37,7 +37,7 @@ on the **same Wi-Fi network**.
 
 ### a. Download the watch APK onto your phone
 
-Download [`padel-pulse-wear_7.apk`](https://sivivatu.github.io/padel-pulse-beta/wear/padel-pulse-wear_7.apk) (0.1.0-beta.7)
+Download [`padel-pulse-wear_8.apk`](https://sivivatu.github.io/padel-pulse-beta/wear/padel-pulse-wear_8.apk) (0.1.0-beta.8)
 in the phone's browser. It saves to **Downloads**. Don't open it on the phone; it is
 a watch-only app and won't install there.
 
@@ -69,7 +69,7 @@ and has screenshots of every step below.
 
 1. Close and reopen Wear Installer 2. Check that the IP and **connection port** match the
    watch's **Wireless debugging** screen (this port is different from the pairing port).
-2. Choose the APK option, pick `padel-pulse-wear_7.apk` from **Downloads**, and tap
+2. Choose the APK option, pick `padel-pulse-wear_8.apk` from **Downloads**, and tap
    **Install**. Approve the debugging prompt on the watch if one appears.
 3. Open **Padel Pulse Wear** from the watch's app list.
 
@@ -97,13 +97,13 @@ With Android Platform-Tools 30 or newer and Wireless debugging on (step c):
 ```sh
 adb pair <watch-ip>:<pairing-port>      # enter the 6-digit code when asked
 adb connect <watch-ip>:<connection-port>
-adb install padel-pulse-wear_7.apk
+adb install padel-pulse-wear_8.apk
 ```
 
 ## Verify the downloads
 
 Certificates are published in [`signing-certificates.json`](signing-certificates.json).
-Current SHA-256 hashes: phone APK `7524b8d2c204e14048378d15c3c7036c19671bf08bced04145e43c1c44627d33`, watch APK `fea6d0370705832bcf7db01b1af656008f3b249a140e86b1c3cd4bc30e7e14bd`
+Current SHA-256 hashes: phone APK `54e59216397b9ff2eb746f66509d4866eaa1a9cb88546fc5a466754bfea760cf`, watch APK `c83a47b56b34cf41ce814b35d9133e456474b282265c3267590815e7890c4336`
 (also on the [install page](https://sivivatu.github.io/padel-pulse-beta/)). The phone and watch APKs
 are signed with the same certificate, which Wear OS requires for them to talk to each
 other.
